@@ -2,6 +2,8 @@
 
 This Ruby gem calls Crawlora's hosted OpenDota API at `https://api.crawlora.net/api/v1`. It exposes 30 endpoints covering Dota 2 matches, heroes, players, teams, leagues, statistics, and game constants; it does not call or scrape OpenDota directly. Requests require your Crawlora API key and use your account's service plan.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=opendota-ruby-playground) · [Sign up](https://crawlora.net/signup?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=opendota-ruby-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=opendota-ruby-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=opendota-ruby-pricing)
+
 ## Install
 
 ```ruby

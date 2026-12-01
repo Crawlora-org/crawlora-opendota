@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "crawlora-opendota"
 version = "0.1.0"
-description = "Crawlora OpenDota API client with 30 endpoints for Dota 2 matches, heroes, players, teams, leagues, statistics, and game constants"
+description = "Python client for Crawlora's hosted OpenDota API. Access Dota 2 matches, heroes, players, teams, leagues, statistics, and game constants."
 readme = "README.md"
 keywords = ["crawlora", "api-client", "sdk", "web-scraping", "scraping-api", "opendota", "opendota-api", "opendota-scraper", "opendota-data", "opendota-dota-2-matches", "opendota-heroes", "opendota-players", "opendota-teams", "opendota-leagues", "opendota-statistics", "opendota-game-constants"]
 requires-python = ">=3.10"
