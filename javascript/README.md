@@ -3,6 +3,8 @@
 JavaScript and TypeScript client for Crawlora's hosted OpenDota API.
 It exposes 30 API endpoints for Dota 2 matches, heroes, players, teams, leagues, statistics, and game constants through [Crawlora](https://crawlora.net/?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=opendota-javascript-homepage). It does not run a browser or scrape OpenDota locally. A Crawlora account and `CRAWLORA_API_KEY` are required, and API use is billed under your Crawlora account. Crawlora is independent from and not endorsed by OpenDota or its owners.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=opendota-javascript-playground) · [Sign up](https://crawlora.net/signup?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=opendota-javascript-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=opendota-javascript-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=opendota-javascript-pricing)
+
 ## Install
 
 ```sh

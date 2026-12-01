@@ -2,6 +2,8 @@
 
 This PHP package calls Crawlora's hosted OpenDota API at `https://api.crawlora.net/api/v1`. It exposes 30 endpoints covering Dota 2 matches, heroes, players, teams, leagues, statistics, and game constants. It does not call or scrape OpenDota directly. Requests require a Crawlora API key and use your Crawlora account's service plan.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=opendota-php-playground) · [Sign up](https://crawlora.net/signup?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=opendota-php-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=opendota-php-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=opendota-php-pricing)
+
 ## Install
 
 ```sh

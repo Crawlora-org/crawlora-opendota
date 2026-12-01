@@ -1,7 +1,7 @@
 {
   "name": "@crawlora-org/opendota",
   "version": "0.1.0",
-  "description": "Crawlora OpenDota API client with 30 endpoints for Dota 2 matches, heroes, players, teams, leagues, statistics, and game constants",
+  "description": "JavaScript and TypeScript client for Crawlora's hosted OpenDota API. Access Dota 2 matches, heroes, players, teams, leagues, statistics, and game constants.",
   "homepage": "https://crawlora.net/?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=opendota-javascript-homepage",
   "bugs": { "url": "https://github.com/Crawlora-org/crawlora-opendota/issues" },
   "keywords": ["crawlora", "api-client", "sdk", "web-scraping", "scraping-api", "opendota", "opendota-api", "opendota-scraper", "opendota-data", "opendota-dota-2-matches", "opendota-heroes", "opendota-players", "opendota-teams", "opendota-leagues", "opendota-statistics", "opendota-game-constants"],

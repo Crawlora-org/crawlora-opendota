@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-opendota"
   spec.version = Crawlora::Opendota::VERSION
   spec.summary = "OpenDota API client for Crawlora (30 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted OpenDota API. Covers Dota 2 matches, heroes, players, teams, leagues, statistics, and game constants across 30 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted OpenDota API. Access Dota 2 matches, heroes, players, teams, leagues, statistics, and game constants. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"

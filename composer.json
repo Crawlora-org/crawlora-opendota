@@ -1,6 +1,6 @@
 {
   "name": "crawlora/opendota",
-  "description": "Crawlora OpenDota API client with 30 endpoints for Dota 2 matches, heroes, players, teams, leagues, statistics, and game constants",
+  "description": "PHP client for Crawlora's hosted OpenDota API. Access Dota 2 matches, heroes, players, teams, leagues, statistics, and game constants.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -42,6 +42,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=opendota-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-opendota",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=opendota-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-opendota/blob/main/php/README.md"
   }
 }
